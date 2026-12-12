@@ -1,0 +1,167 @@
+{
+ "note": "Edit this file to add or change campaigns. Dates are YYYY-MM-DD. An item can have a fixed \"date\", or \"offset\" = days after the campaign start (used when the launch date is not set yet). utm_campaign must match the links exactly so GA4 numbers line up.",
+ "campaigns": [
+  {
+   "id": "site-relaunch",
+   "name": "kaleris.com relaunch",
+   "owner": "Web Marketing (Delray)",
+   "sfdc_campaign_id": "",
+   "utm_campaign": "",
+   "start": "2026-12-18",
+   "end": "2027-01-17",
+   "notes": "Website launch and the 30-day lift read. Not a paid campaign: no link tag.",
+   "items": [
+    {
+     "name": "Pre-launch baseline logged",
+     "type": "RevOps",
+     "owner": "Delray",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Tracking layer and GTM live on siterevamp",
+     "type": "Tracking",
+     "owner": "Delray",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Form campaigns, handoffs and Launch QA",
+     "type": "RevOps",
+     "owner": "Delray, Nigel",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "Launch on Live",
+     "type": "Website",
+     "owner": "Delray",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "24-hour check",
+     "type": "RevOps",
+     "owner": "Delray",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "30-day lift report vs baseline",
+     "type": "RevOps",
+     "owner": "Delray",
+     "date": "2027-01-17"
+    }
+   ]
+  },
+  {
+   "id": "idc-marketscape-tms-2026",
+   "name": "IDC MarketScape TMS 2026",
+   "owner": "MarComm (Dominique)",
+   "sfdc_campaign_id": "",
+   "utm_campaign": "",
+   "start": null,
+   "end": "2027-11-04",
+   "notes": "Launch date to confirm after IDC approval (the guide’s Nov 30 target has passed). Excerpt licence ends Nov 4, 2027. Create the Salesforce campaign and link tag before launch.",
+   "items": [
+    {
+     "name": "Internal review (Dominique, Suzy, legal, brand)",
+     "type": "Approval",
+     "owner": "Dominique",
+     "offset": null
+    },
+    {
+     "name": "Submit package to IDC Permissions",
+     "type": "Approval",
+     "owner": "Dominique",
+     "offset": null
+    },
+    {
+     "name": "Press release",
+     "type": "PR",
+     "owner": "Dominique",
+     "offset": 0
+    },
+    {
+     "name": "IDC landing page + solution page banners",
+     "type": "Website",
+     "owner": "Suzy, Delray",
+     "offset": 0
+    },
+    {
+     "name": "Sales enablement deck and talk track",
+     "type": "Sales",
+     "owner": "Darius",
+     "offset": 0
+    },
+    {
+     "name": "LinkedIn launch post + Kirk amplification",
+     "type": "Social",
+     "owner": "Kirubaa",
+     "offset": 0
+    },
+    {
+     "name": "Rail-focused post",
+     "type": "Social",
+     "owner": "Kirubaa",
+     "offset": 2
+    },
+    {
+     "name": "Yard and visibility post",
+     "type": "Social",
+     "owner": "Kirubaa",
+     "offset": 7
+    },
+    {
+     "name": "Implementation post",
+     "type": "Social",
+     "owner": "Kirubaa",
+     "offset": 14
+    },
+    {
+     "name": "Emails: customer, rail prospect, yard prospect",
+     "type": "Email",
+     "owner": "Donnisha",
+     "offset": null
+    },
+    {
+     "name": "Excerpt licence ends: take down or renew",
+     "type": "Compliance",
+     "owner": "MarComm",
+     "date": "2027-11-04"
+    }
+   ]
+  },
+  {
+   "id": "exit-offer",
+   "name": "Exit offer (Solutions Architect assessment)",
+   "owner": "Web Marketing + RevOps",
+   "sfdc_campaign_id": "",
+   "utm_campaign": "",
+   "start": null,
+   "end": null,
+   "notes": "Built into kaleris-core 1.1.0, switched off. Start date = the day it is switched on; review 14 days later against the 10% hold-out.",
+   "items": [
+    {
+     "name": "Contact form hidden fields + contact_us2 router check",
+     "type": "RevOps",
+     "owner": "Delray, Nigel",
+     "offset": null
+    },
+    {
+     "name": "Wording approved by Product Marketing",
+     "type": "Approval",
+     "owner": "Suzy",
+     "offset": null
+    },
+    {
+     "name": "Switch on (desktop: TOS, YMS, TMS/rail)",
+     "type": "Website",
+     "owner": "Delray",
+     "offset": 0
+    },
+    {
+     "name": "Two-week review vs hold-out",
+     "type": "RevOps",
+     "owner": "Delray",
+     "offset": 14
+    }
+   ]
+  }
+ ]
+}

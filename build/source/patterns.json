@@ -1,0 +1,206 @@
+[
+ [
+  "case-study-page",
+  "Case study (full page)",
+  "kaleris-pages",
+  "Impact KPIs, the challenge, the solution, the results and the customer quote."
+ ],
+ [
+  "case-study",
+  "Case study \u00b7 Customer quote",
+  "kaleris-sections",
+  "Approved customer quote, attribution, headshot and one outcome metric."
+ ],
+ [
+  "cta-band-demo",
+  "Demo CTA",
+  "kaleris-cta",
+  "Navy demo band. Button goes to /contact/ (Gravity Forms + Chili Piper)."
+ ],
+ [
+  "cta-inline",
+  "Inline demo CTA",
+  "kaleris-cta",
+  "Compact navy CTA for articles and long pages."
+ ],
+ [
+  "faq",
+  "FAQ",
+  "kaleris-sections",
+  "Accordion of questions. Mirror it in FAQPage schema."
+ ],
+ [
+  "feature-row-left",
+  "Feature row \u00b7 Image left",
+  "kaleris-sections",
+  "Image left, copy right. Also used for product features and case-study Challenge / Solution / Results."
+ ],
+ [
+  "feature-row-right",
+  "Feature row \u00b7 Image right",
+  "kaleris-sections",
+  "Copy left, image right."
+ ],
+ [
+  "footer-main",
+  "Footer \u00b7 Main",
+  "footer",
+  "Dark site footer: faded KALERIS wordmark, headquarters and social links, four link columns, Ask AI links, legal links (Figma 300:1005)."
+ ],
+ [
+  "footer-v2",
+  "Footer \u00b7 Design system (v2)",
+  "kaleris-sections",
+  "Footer from the template designs: pitch, four link columns and legal links. Check the link URLs before use."
+ ],
+ [
+  "hero-centered",
+  "Hero \u00b7 Centered",
+  "kaleris-heroes",
+  "Text-only hero on the grid background. Used on solution category, industry and tool pages."
+ ],
+ [
+  "hero-error",
+  "Hero \u00b7 Error + search",
+  "kaleris-heroes",
+  "404 hero with site search."
+ ],
+ [
+  "hero-featured",
+  "Hero \u00b7 Featured resource",
+  "kaleris-heroes",
+  "Featured resource hero for the resources hub."
+ ],
+ [
+  "hero-minimal",
+  "Hero \u00b7 Minimal",
+  "kaleris-heroes",
+  "Text-only hero without buttons. Used on interactive tool pages."
+ ],
+ [
+  "hero-split-cta",
+  "Hero \u00b7 Split-CTA",
+  "kaleris-heroes",
+  "Eyebrow, display headline, lead, primary + secondary buttons, image on the right."
+ ],
+ [
+  "hero-split-form",
+  "Hero \u00b7 Split-Form",
+  "kaleris-heroes",
+  "Copy on the left, demo form on the right. Set the Gravity Forms ID in the shortcode block."
+ ],
+ [
+  "home-cta",
+  "Home \u00b7 CTA band",
+  "kaleris-home, kaleris-cta",
+  "Organism/CTA band \u00b7 Default."
+ ],
+ [
+  "home-hero",
+  "Home \u00b7 Hero (Split-CTA, rotating)",
+  "kaleris-home, kaleris-heroes",
+  "Organism/Hero/Split-CTA. Three slides share the same layout; delete slides to show one static hero."
+ ],
+ [
+  "home-outcomes",
+  "Home \u00b7 Customer outcomes",
+  "kaleris-home, kaleris-sections",
+  "Organism/Case study with a row of customer cards underneath."
+ ],
+ [
+  "home-platform",
+  "Home \u00b7 Platform feature row",
+  "kaleris-home, kaleris-sections",
+  "Organism/Feature row on the inverse (navy) surface, with the dotted globe as media."
+ ],
+ [
+  "home-proof",
+  "Home \u00b7 Proof strip",
+  "kaleris-home, kaleris-sections",
+  "Organism/Proof strip with a scrollable logo row. Replace logos and numbers with approved content."
+ ],
+ [
+  "home-resources",
+  "Home \u00b7 News & resources",
+  "kaleris-home, kaleris-sections",
+  "Organism/Resource cards \u00b7 Three-up: the latest three posts, filled automatically."
+ ],
+ [
+  "home-solutions",
+  "Home \u00b7 Solutions tabs + calculator",
+  "kaleris-home, kaleris-sections",
+  "Tabbed solutions. The first tab holds the live benchmark calculator (Organism/Calculator via [kaleris_calculator])."
+ ],
+ [
+  "home-testimonials",
+  "Home \u00b7 Testimonials",
+  "kaleris-home, kaleris-sections",
+  "Organism/Testimonials: featured quote with video, scrolling logo strip and two supporting quotes. Swap the image for a YouTube Embed block to show a video."
+ ],
+ [
+  "kpi-band-four",
+  "KPI band \u00b7 Four",
+  "kaleris-sections",
+  "Four KPI cells. Use approved, sourced numbers only."
+ ],
+ [
+  "kpi-band",
+  "KPI band",
+  "kaleris-sections",
+  "Three KPI cells on the grid background. Use approved, sourced numbers only."
+ ],
+ [
+  "page-home",
+  "Homepage (full page)",
+  "kaleris-home, kaleris-pages",
+  "The complete homepage: all homepage sections in order."
+ ],
+ [
+  "proof-strip",
+  "Proof strip",
+  "kaleris-sections",
+  "Customer logos and proof statistics. Replace with approved logos and sourced numbers."
+ ],
+ [
+  "resource-cards-three",
+  "Resources \u00b7 Latest three",
+  "kaleris-sections",
+  "Latest three resources as cards. Change the post type or category in the Query settings."
+ ],
+ [
+  "solution-grid-four",
+  "Solution grid \u00b7 Four-up",
+  "kaleris-sections",
+  "Four linked solution cards on the grid background."
+ ],
+ [
+  "solution-grid-quick-links",
+  "Solution grid \u00b7 Quick links",
+  "kaleris-sections",
+  "Three quick links back into the site."
+ ],
+ [
+  "solution-grid-six",
+  "Solution grid \u00b7 3 \u00d7 2",
+  "kaleris-sections",
+  "Six linked solution cards in a 3 \u00d7 2 grid."
+ ],
+ [
+  "solution-grid-use-cases",
+  "Solution grid \u00b7 Use cases",
+  "kaleris-sections",
+  "Three use-case cards for industry pages."
+ ],
+ [
+  "sticky-subnav",
+  "Sticky sub-nav",
+  "kaleris-sections",
+  "In-page links that stick under the header. Give each target section a matching HTML anchor."
+ ],
+ [
+  "story-globe",
+  "Home \u00b7 Story (globe scroll reveal)",
+  "kaleris-home, kaleris-sections",
+  "Scroll-linked story: the globe spins, the text reveals word by word, then the CTA opens a row of solution cards."
+ ]
+]

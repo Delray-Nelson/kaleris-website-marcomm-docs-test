@@ -1,0 +1,161 @@
+{
+ "note": "Edit to match the tracking plan. watch_from = first day the event should fire on Live (null = not switched on yet). alert_on_zero = a day with zero is a problem.",
+ "events": [
+  {
+   "name": "form_submit",
+   "tier": "Conversion",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "meeting_booked",
+   "tier": "Conversion",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "calculator_lead",
+   "tier": "Conversion",
+   "watch_from": null,
+   "alert_on_zero": true
+  },
+  {
+   "name": "asset_download",
+   "tier": "Intent",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "cta_click",
+   "tier": "Intent",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "contact_click",
+   "tier": "Intent",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "calculator_start",
+   "tier": "Intent",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "calculator_complete",
+   "tier": "Intent",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "calculator_review_open",
+   "tier": "Intent",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "account_identified",
+   "tier": "Account",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "nav_open",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "nav_click",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  },
+  {
+   "name": "announcement_click",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "hero_slide",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "tab_select",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "video_play",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "video_progress",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "faq_expand",
+   "tier": "Micro",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "resource_filter",
+   "tier": "Micro",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "consent_update",
+   "tier": "System",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": false
+  },
+  {
+   "name": "exit_offer_view",
+   "tier": "Intent",
+   "watch_from": null,
+   "alert_on_zero": true
+  },
+  {
+   "name": "exit_offer_expand",
+   "tier": "Micro",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "exit_offer_dismiss",
+   "tier": "Micro",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "exit_offer_holdout",
+   "tier": "System",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "exit_offer_no_booking",
+   "tier": "Intent",
+   "watch_from": null,
+   "alert_on_zero": false
+  },
+  {
+   "name": "page_view",
+   "tier": "Context",
+   "watch_from": "2026-12-18",
+   "alert_on_zero": true
+  }
+ ]
+}
